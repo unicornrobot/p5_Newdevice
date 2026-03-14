@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sketch</title>
+
+    <link rel="stylesheet" type="text/css" href="style.css">
+
+    <script src="libraries/p5.min.js"></script>
+    <script src="libraries/p5.brush.js"></script>
+    <script src="libraries/p5.sound.min.js"></script>
+    <script src="libraries/p5.webserial.js"></script>
+    <script src="libraries/webmidi.iife.js"></script>
+
+
+    <script src="webmidifuncs.js"></script>
+    <script src="webserialfuncs.js"></script>
+
+    <!-- Core app structure -->
+    <script src="js/app-config.js"></script>
+    <script src="js/state.js"></script>
+    <script src="js/scene-manager.js"></script>
+
+    <!-- Scenes -->
+    <script src="js/scenes/scene-debug.js"></script>
+    <script src="js/scenes/scene-live-graphs.js"></script>
+    <script src="js/scenes/scene-geometric.js"></script>
+    <script src="js/scenes/scene-flowers.js"></script>
+    <script src="js/scenes/scene-weave.js"></script>
+    <script src="js/scenes/scene-dashboard.js"></script>
+    <script src="js/scenes/scene-results.js"></script>
+    <script src="js/scenes/scene-start.js"></script>
+
+    <!--color generation-->
+    <script type="module">
+      import { generateColorRamp } from  "https://esm.sh/rampensau/";
+
+      window.generateColorRamp = generateColorRamp; // Expose to global scope
+
+    </script>
+    
+    
+  </head>
+
+  <body>
+    <script src="sketch.js"></script>
+  </body>
+</html>
